@@ -1,23 +1,6 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-<script>
-/* Pixel da Meta (carregado pelo GTM): PageView e InitiateCheckout levam page_variant=v2. */
-(function(){
-  if(window.fbq)return;
-  var w=function(){
-    var a=[].slice.call(arguments);
-    if(a[0]==='track'&&(a[1]==='PageView'||a[1]==='InitiateCheckout')){
-      var o={},x=a[2]&&typeof a[2]==='object'?a[2]:{},k;
-      for(k in x)o[k]=x[k];
-      o.page_variant='v2';a[2]=o;
-    }
-    if(w.callMethod)w.callMethod.apply(w,a);else w.queue.push(a);
-  };
-  window.fbq=w;if(!window._fbq)window._fbq=w;
-  w.push=w;w.loaded=true;w.version='2.0';w.queue=[];
-})();
-</script>
 <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-W9XCN54J');</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -282,8 +265,7 @@
 <!-- BLOCO 0 — FAIXA DO LOTE (estática). Números vêm do CONFIG. -->
 <div class="lote-bar" id="loteBar">
   <div class="container">
-    <span class="so-aberto"><b data-fill="loteNome">Ingresso desta semana</b>: <span data-fill="precoVista">R$ 39,90</span> à vista ou <span data-fill="parcelas">12x de R$ 3,90</span>. Vale até <span data-fill="prazoTexto">segunda, 23/11</span>.</span>
-    <span class="so-aberto">Termina em: <span class="cd-inline" data-countdown-inline>--d --h --m --s</span></span>
+    <span class="so-aberto"><b data-fill="loteNome">Ingresso</b>: <span data-fill="precoVista">R$ 29,90</span> à vista.</span>
     <a href="#investimento" class="btn so-aberto">GARANTIR MEU INGRESSO</a>
     <span class="lote-encerrado-msg">O prazo deste valor terminou.</span>
   </div>
@@ -505,17 +487,10 @@
     <div class="prose">
       <div class="preco-box">
         <div class="so-aberto">
-          <span class="lote-selo" data-fill="loteNome">Ingresso desta semana</span>
+          <span class="lote-selo" data-fill="loteNome">Ingresso</span>
           <div class="preco-de">De <span data-fill="precoDe">R$ 497,00</span> por</div>
-          <div class="preco-principal" data-fill="precoVista">R$ 39,90</div>
-          <div class="preco-vista">à vista, ou <span data-fill="parcelas">12x de R$ 3,90</span></div>
-          <div class="countdown" data-countdown>
-            <div class="cd-item"><b data-u="d">--</b><span>dias</span></div>
-            <div class="cd-item"><b data-u="h">--</b><span>horas</span></div>
-            <div class="cd-item"><b data-u="m">--</b><span>minutos</span></div>
-            <div class="cd-item"><b data-u="s">--</b><span>segundos</span></div>
-          </div>
-          <p class="preco-aviso">Este valor vale até <span data-fill="prazoTexto">segunda, 23/11</span>. Depois do prazo, o valor muda.</p>
+          <div class="preco-principal" data-fill="precoVista">R$ 29,90</div>
+          <div class="preco-vista">à vista</div>
           <ul class="preco-lista" style="margin-top:22px;max-width:360px;">
             <li>✓ Acesso aos 2 dias, ao vivo, pelo Zoom</li>
             <li>✓ Vivências guiadas de conexão e autoconhecimento</li>
@@ -555,7 +530,7 @@
     <div class="id-photo"><img src="../assets-kit/img/fechamento.jpg" alt="Ricardo Di Napoli assinando um livro para um aluno" style="object-position:top;"></div>
     <div>
       <h2>Você não precisa continuar duvidando do que sente.</h2>
-      <p>Dois dias, ao vivo, com fundamento. Sem atalho e sem misticismo vazio. <strong>O lugar para começar é este.</strong> <span class="so-aberto">Seu ingresso está a <span data-fill="precoVista">R$ 39,90</span> à vista até <span data-fill="prazoTexto">segunda, 23/11</span>. Depois do prazo, o valor muda.</span></p>
+      <p>Dois dias, ao vivo, com fundamento. Sem atalho e sem misticismo vazio. <strong>O lugar para começar é este.</strong> <span class="so-aberto">Seu ingresso está a <span data-fill="precoVista">R$ 29,90</span> à vista.</span></p>
       <a href="#investimento" class="btn">QUERO ENTENDER O QUE EU SINTO</a>
     </div>
   </div>
@@ -570,17 +545,13 @@
 
 <script>
   /* ===================================================================
-     CONFIG DA ESCADA DE PREÇO — é AQUI que se troca preço, parcela e prazo. Mais nenhum lugar da página tem preço/data.
-     Cada degrau vale até o seu prazoISO (fuso fixo -03:00, Brasília), igual para todo visitante. Vira sozinho:
-     49,90 e 59,90 entram automaticamente. O texto da página nunca mostra o próximo valor.
+     CONFIG DO PREÇO — é AQUI que se troca o preço (R$ 29,90 fixo, escada cancelada em 28/11 pelo Edvan; sem parcelamento prometido até ligar o 12x na Guru). Mais nenhum lugar da página tem preço/data.
      PROIBIDO: contador que reinicia por visitante (cookie/localStorage). Acabando o último degrau, aparece a mensagem de encerrado.
      =================================================================== */
   var CONFIG = {
     checkout: 'https://pagamento.aranduacademy.com.br/pay/imersao-umbanda-natural-oficial',
     precos: [
-      { loteNome:'Ingresso desta semana', prazoISO:'2026-11-23T23:59:59-03:00', prazoTexto:'segunda, 23/11', precoDe:'R$ 497,00', parcelas:'12x de R$ 3,90', precoVista:'R$ 39,90' },
-      { loteNome:'Ingresso desta semana', prazoISO:'2026-11-30T23:59:59-03:00', prazoTexto:'segunda, 30/11', precoDe:'R$ 497,00', parcelas:'12x de R$ 4,90', precoVista:'R$ 49,90' },
-      { loteNome:'Ingresso desta semana', prazoISO:'2026-12-07T23:59:59-03:00', prazoTexto:'segunda, 07/12', precoDe:'R$ 497,00', parcelas:'12x de R$ 5,90', precoVista:'R$ 59,90' }
+      { loteNome:'Ingresso', prazoISO:'2026-12-06T00:00:00-03:00', prazoTexto:'', precoDe:'R$ 497,00', parcelas:'', precoVista:'R$ 29,90' }
     ]
   };
   var VARIANTE = 'v2';     /* prefixo do utm_content ('' = não mexe no utm_content) */
