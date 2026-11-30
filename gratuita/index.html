@@ -236,12 +236,9 @@ fbq('init','221011049735408');fbq('track','PageView');</script>
   @media (min-width:1200px){ :root{ --pad-x:72px; } }
 
   /* ===== FORMULARIO (usa so variaveis do :root) ===== */
-  .cad-form{ display:grid; gap:12px; max-width:480px; margin:18px auto 0; text-align:left; }
-  .cad-form label{ font-weight:600; font-size:.95rem; }
-  .cad-form input{ width:100%; font:inherit; font-size:1rem; padding:15px 16px; border-radius:12px; border:1px solid var(--line); background:var(--white); color:var(--ink); }
-  .cad-form input:focus{ outline:3px solid var(--sand); }
-  .cad-form button{ border:0; cursor:pointer; font-family:inherit; }
   .cad-nota{ font-size:.92rem; color:#CFCAB6; margin:14px 0 0; }
+  .cad-embed{ max-width:480px; margin:18px auto 0; }
+  .cad-alt{ margin-top:12px; }
   .cad-msg{ display:none; font-size:.95rem; margin:0; padding:12px 14px; border-radius:12px; background:rgba(255,255,255,.10); }
   .troca{ background:#fff3b0; color:#2B2B2A; padding:0 4px; border-radius:4px; font-size:.8rem; }
   .oferta-sep{ border:0; border-top:1px solid var(--line); margin:0 0 28px; }
@@ -261,7 +258,7 @@ fbq('init','221011049735408');fbq('track','PageView');</script>
       <span class="tag">Última imersão do ano | Gratuita</span>
       <h1>Imersão Umbanda Natural: 2 dias para entender o que você sente e viver a Umbanda com fundamento.</h1>
       <p class="lede">Ao vivo, pelo Zoom, com Ricardo Di Napoli. Agora gratuita e aberta para você. Basta se cadastrar.</p>
-      <a href="#cadastro" class="btn btn-block">Quero participar de graça</a>
+      <a href="https://app.neverlosesales.com.br/f/n0jpqv" data-cad class="btn btn-block">Quero participar de graça</a>
     </div>
     <div class="hero-mosaic" style="margin-bottom:56px">
       <img class="m1" src="/assets-kit/img/hero-1.jpg" alt="Ricardo Di Napoli sorrindo">
@@ -293,7 +290,7 @@ fbq('init','221011049735408');fbq('track','PageView');</script>
     <div>
       <h2>Quase sempre, o problema não é falta de dom. É falta de fundamento.</h2>
       <p class="lede">Quando alguém explica o porquê de cada coisa, com calma e com teologia, a confusão dá lugar a segurança. Sem atalho e sem misticismo vazio.</p>
-      <div class="btn-center"><a href="#cadastro" class="btn">Quero participar de graça</a></div>
+      <div class="btn-center"><a href="https://app.neverlosesales.com.br/f/n0jpqv" data-cad class="btn">Quero participar de graça</a></div>
     </div>
   </div>
 </section>
@@ -305,7 +302,7 @@ fbq('init','221011049735408');fbq('track','PageView');</script>
       <p><strong>Dia 1, sexta, 04/12, das 18h30 às 21h30: Sintonia e Percepção.</strong><br>Vamos entender a lógica por trás da sensibilidade, da intuição e da chamada mediunidade, com vivências guiadas ao vivo.</p>
       <p><strong>Dia 2, sábado, 05/12, das 9h às 15h: Entidades e Fundamentos.</strong><br>Vamos conhecer os arquétipos espirituais da Umbanda e o que cada um representa, de forma teológica.</p>
       <p>Você sai com mais clareza sobre o que é sensibilidade, o que é intuição e como caminhar com fundamento.</p>
-      <div class="btn-center"><a href="#cadastro" class="btn">Quero participar de graça</a></div>
+      <div class="btn-center"><a href="https://app.neverlosesales.com.br/f/n0jpqv" data-cad class="btn">Quero participar de graça</a></div>
     </div>
     <div class="block-photo"><img src="/assets-kit/img/cronograma-1.jpg" style="object-position:50% 20%" alt="Ricardo gesticulando durante a fala, ao vivo"></div>
   </div>
@@ -340,56 +337,27 @@ fbq('init','221011049735408');fbq('track','PageView');</script>
       <h2>Será a última imersão do ano.</h2>
       <p class="lede">Faça seu cadastro agora e reserve sexta à noite e sábado de manhã para você.</p>
       <h3>Faça seu cadastro gratuito</h3>
-      <!-- TROCA: formulário Never Lose ID 81ee8153-42a9-422c-adea-0a6ffc4e7d1f, tag IUN13-GRATUITA. Falta o jeito de embutir (Pablo): ajustar CADASTRO.endpoint no script abaixo -->
-      <form class="cad-form" id="cadForm" novalidate>
-        <label for="f-nome">Seu nome</label>
-        <input id="f-nome" name="nome" type="text" autocomplete="name" required>
-        <label for="f-email">Seu melhor e-mail</label>
-        <input id="f-email" name="email" type="email" autocomplete="email" required>
-        <label for="f-tel">Seu telefone com DDD (WhatsApp)</label>
-        <input id="f-tel" name="telefone" type="tel" autocomplete="tel" inputmode="tel" required>
-        <button type="submit" class="btn btn-block">Quero participar de graça</button>
-        <p class="cad-msg" id="cadMsg" role="status"></p>
-      </form>
+      <!-- Formulário Never Lose (link público; iframe bloqueado pelo Never Lose) ID 81ee8153-42a9-422c-adea-0a6ffc4e7d1f (tag IUN13-GRATUITA). Ao concluir, ele mesmo redireciona para /obrigado-gratuita/, onde disparam Lead e CompleteRegistration. -->
+      <div class="cad-embed">
+                <a href="https://app.neverlosesales.com.br/f/n0jpqv" class="btn btn-block cad-alt" id="cadLink" data-cad>Quero participar de graça</a>
+      </div>
       <p class="cad-nota">Você vai receber o link e os avisos por e-mail e WhatsApp. Seus dados ficam só com a Arandu Academy.</p>
     </div>
   </div>
 </section>
 
 <footer>Imersão Umbanda Natural — Ricardo Di Napoli · Arandu Academy — Todos os direitos reservados</footer>
-<div class="cta-sticky" id="sticky"><a href="#cadastro" class="btn btn-block">Quero participar de graça</a></div>
+<div class="cta-sticky" id="sticky"><a href="https://app.neverlosesales.com.br/f/n0jpqv" data-cad class="btn btn-block">Quero participar de graça</a></div>
 <script>
-var CADASTRO = {
-  formId: '81ee8153-42a9-422c-adea-0a6ffc4e7d1f',   /* formulário Never Lose */
-  formLink: 'https://app.neverlosesales.com.br/f/n0jpqv',
-  tag: 'IUN13-GRATUITA',
-  endpoint: '',   /* TROCA: jeito de embutir/enviar ao Never Lose + redirecionamento para /obrigado-gratuita/ (Pablo manda nos comentários) */
-  obrigado: '/obrigado-gratuita/'
-};
+/* Lead e CompleteRegistration NÃO disparam aqui: só em /obrigado-gratuita/ (envio deu certo). */
+var CADASTRO = { formLink: 'https://app.neverlosesales.com.br/f/n0jpqv' };
 (function(){
-  var f=document.getElementById('cadForm'), m=document.getElementById('cadMsg');
-  var sp=new URLSearchParams(location.search), utm={};
-  ['utm_source','utm_medium','utm_campaign','utm_content','utm_term'].forEach(function(k){ if(sp.get(k)) utm[k]=sp.get(k); });
-  function aviso(t){ m.textContent=t; m.style.display='block'; }
-  f.addEventListener('submit',function(e){
-    e.preventDefault();
-    var d={form_id:CADASTRO.formId,tag:CADASTRO.tag,name:f.nome.value.trim(),email:f.email.value.trim(),phone:f.telefone.value.trim()};
-    if(!d.name||!/^\S+@\S+\.\S+$/.test(d.email)||d.phone.replace(/\D/g,'').length<10){ aviso('Confira seu nome, e-mail e telefone com DDD.'); return; }
-    var q=location.search||'';
-    function ir(){
-      (window.dataLayer=window.dataLayer||[]).push({event:'cadastro_gratuita'});
-      try{ fbq('track','Lead'); fbq('track','CompleteRegistration'); }catch(x){}
-      setTimeout(function(){ location.href=CADASTRO.obrigado+q; },400);
-    }
-    if(!CADASTRO.endpoint){
-      if(sp.get('teste')==='1'){ ir(); return; }
-      aviso('Cadastro ainda não conectado (modo de pré-visualização).'); return;
-    }
-    for(var k in utm) d[k]=utm[k];
-    fetch(CADASTRO.endpoint,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)})
-      .then(function(r){ if(!r.ok) throw 0; ir(); })
-      .catch(function(){ aviso('Não foi possível enviar agora. Tente de novo em instantes.'); });
-  });
+  /* repassa as UTMs da URL para o formulário (iframe e botão de reserva) */
+  var sp=new URLSearchParams(location.search), q=[];
+  ['utm_source','utm_medium','utm_campaign','utm_content','utm_term'].forEach(function(k){ if(sp.get(k)) q.push(k+'='+encodeURIComponent(sp.get(k))); });
+  var url=CADASTRO.formLink+(q.length?'?'+q.join('&'):'');
+  /* O Never Lose bloqueia o formulário dentro de iframe (testado): todos os botões abrem o formulário com as UTMs */
+  Array.prototype.forEach.call(document.querySelectorAll('a[data-cad]'),function(a){ a.href=url; });
   var h=document.getElementById('hero'), s=document.getElementById('sticky'), c=document.getElementById('cadastro');
   function sc(){ var y=h.getBoundingClientRect().bottom<0, r=c.getBoundingClientRect(); s.classList.toggle('show', y && !(r.top<innerHeight && r.bottom>0)); }
   addEventListener('scroll',sc,{passive:true}); sc();

@@ -309,6 +309,8 @@ fbq('init','221011049735408');fbq('track','PageView');</script>
 <footer>Imersão Umbanda Natural — Ricardo Di Napoli · Arandu Academy — Todos os direitos reservados</footer>
 <script>
 /* TROCA: [LINK GRUPO] e [LINK GRAVAÇÃO] acima, no href dos botões btnGrupo e btnGrav (e apagar a marca amarela). */
+/* Lead e CompleteRegistration: uma vez por sessão, ao chegar aqui depois de enviar o cadastro */
+try{ if(!sessionStorage.getItem('iun13_lead')){ sessionStorage.setItem('iun13_lead','1'); fbq('track','Lead'); fbq('track','CompleteRegistration'); (window.dataLayer=window.dataLayer||[]).push({event:'cadastro_gratuita'}); } }catch(x){}
 document.getElementById('btnGrav').addEventListener('click',function(){ try{ fbq('track','InitiateCheckout',{value:147,currency:'BRL',content_name:'Gravacao IUN13'}); }catch(x){} });
 document.getElementById('btnAgenda').addEventListener('click',function(e){
   e.preventDefault();
