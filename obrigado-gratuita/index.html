@@ -242,7 +242,6 @@ fbq('init','221011049735408');fbq('track','PageView');</script>
   .cad-form button{ border:0; cursor:pointer; font-family:inherit; }
   .cad-nota{ font-size:.92rem; color:#CFCAB6; margin:14px 0 0; }
   .cad-msg{ display:none; font-size:.95rem; margin:0; padding:12px 14px; border-radius:12px; background:rgba(255,255,255,.10); }
-  .troca{ background:#fff3b0; color:#2B2B2A; padding:0 4px; border-radius:4px; font-size:.8rem; }
   .oferta-sep{ border:0; border-top:1px solid var(--line); margin:0 0 28px; }
   .faixa{ background:var(--olive-deep); color:#F3F1E8; font-size:1rem; }
   .faixa .container{ display:flex; flex-wrap:wrap; justify-content:center; gap:6px 18px; padding-block:12px; text-align:center; line-height:1.4; }
@@ -253,7 +252,7 @@ fbq('init','221011049735408');fbq('track','PageView');</script>
 <body>
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-W9XCN54J" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
-<div class="faixa"><div class="container"><span><b>Cadastro confirmado</b> | 04/12 às 18h30 | Ao vivo no Zoom</span></div></div>
+<div class="faixa"><div class="container"><span><b>Cadastro confirmado</b> | 04/12 às 18h30 | Ao vivo no YouTube</span></div></div>
 
 <section class="section" id="topo">
   <div class="container split split-text-first">
@@ -261,8 +260,7 @@ fbq('init','221011049735408');fbq('track','PageView');</script>
       <h1>Cadastro confirmado. Nos vemos sexta, às 18h30.</h1>
       <p class="lede">Falta só um passo para não perder nada.</p>
       <h3>Passo 1</h3>
-      <p>Entre no grupo da imersão. É lá que enviamos o aviso quando começar e o link do Zoom.</p>
-      <a href="[LINK GRUPO]" class="btn btn-block" id="btnGrupo">Entrar no grupo da imersão <span class="troca">[LINK GRUPO]</span></a>
+      <p>Fique de olho no seu WhatsApp e no e-mail. É por lá que enviamos o aviso quando começar e o link para assistir ao vivo no YouTube.</p>
     </div>
     <div class="id-photo"><img src="/assets-kit/img/fechamento.jpg" alt="Ricardo cumprimentando um aluno"></div>
   </div>
@@ -277,7 +275,7 @@ fbq('init','221011049735408');fbq('track','PageView');</script>
       <ul class="id-list">
         <li><span class="id-dot"></span><span>Sexta, 04/12, das 18h30 às 21h30</span></li>
         <li><span class="id-dot"></span><span>Sábado, 05/12, das 9h às 15h</span></li>
-        <li><span class="id-dot"></span><span>Ao vivo, pelo Zoom (horário de Brasília)</span></li>
+        <li><span class="id-dot"></span><span>Ao vivo no YouTube (horário de Brasília)</span></li>
       </ul>
       <div class="btn-center"><a href="#" class="btn" id="btnAgenda">Salvar na minha agenda</a></div>
       <h3 style="margin-top:28px">Passo 3</h3>
@@ -300,7 +298,7 @@ fbq('init','221011049735408');fbq('track','PageView');</script>
       </ul>
       <p>A gravação é liberada em até 7 dias depois da imersão. O parcelamento é em até 2x.</p>
       <p><strong>Importante: ela não troca o ao vivo.</strong> Ao vivo você participa das vivências e pode fazer sua pergunta ao Ricardo. A gravação é para rever depois.</p>
-      <div class="btn-center"><a href="[LINK GRAVAÇÃO]" class="btn" id="btnGrav">Quero a gravação por R$ 147 <span class="troca">[LINK GRAVAÇÃO]</span></a></div>
+      <div class="btn-center"><a href="https://pagamento.aranduacademy.com.br/pay/ob-gravacao-imersao-umbanda-natural-em-formato-aulas-dezembro2026" class="btn" id="btnGrav">Quero a gravação por R$ 147</a></div>
       <p class="nota">Não quer agora? Tudo bem, nos vemos ao vivo na sexta.</p>
     </div>
   </div>
@@ -308,15 +306,14 @@ fbq('init','221011049735408');fbq('track','PageView');</script>
 
 <footer>Imersão Umbanda Natural — Ricardo Di Napoli · Arandu Academy — Todos os direitos reservados</footer>
 <script>
-/* TROCA: [LINK GRUPO] e [LINK GRAVAÇÃO] acima, no href dos botões btnGrupo e btnGrav (e apagar a marca amarela). */
 /* Lead e CompleteRegistration: uma vez por sessão, ao chegar aqui depois de enviar o cadastro */
 try{ if(!sessionStorage.getItem('iun13_lead')){ sessionStorage.setItem('iun13_lead','1'); fbq('track','Lead'); fbq('track','CompleteRegistration'); (window.dataLayer=window.dataLayer||[]).push({event:'cadastro_gratuita'}); } }catch(x){}
-document.getElementById('btnGrav').addEventListener('click',function(){ try{ fbq('track','InitiateCheckout',{value:147,currency:'BRL',content_name:'Gravacao IUN13'}); }catch(x){} });
+var _g=document.getElementById('btnGrav'); if(_g) _g.addEventListener('click',function(){ try{ fbq('track','InitiateCheckout',{value:147,currency:'BRL',content_name:'Gravacao IUN13'}); }catch(x){} });
 document.getElementById('btnAgenda').addEventListener('click',function(e){
   e.preventDefault();
   var ics='BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//Arandu//IUN13//PT\r\n'+
-  'BEGIN:VEVENT\r\nUID:iun13-d1@aranduacademy.com.br\r\nDTSTAMP:20261130T000000Z\r\nDTSTART:20261204T213000Z\r\nDTEND:20261205T003000Z\r\nSUMMARY:Imersão Umbanda Natural (dia 1) - ao vivo no Zoom\r\nEND:VEVENT\r\n'+
-  'BEGIN:VEVENT\r\nUID:iun13-d2@aranduacademy.com.br\r\nDTSTAMP:20261130T000000Z\r\nDTSTART:20261205T120000Z\r\nDTEND:20261205T180000Z\r\nSUMMARY:Imersão Umbanda Natural (dia 2) - ao vivo no Zoom\r\nEND:VEVENT\r\nEND:VCALENDAR';
+  'BEGIN:VEVENT\r\nUID:iun13-d1@aranduacademy.com.br\r\nDTSTAMP:20261130T000000Z\r\nDTSTART:20261204T213000Z\r\nDTEND:20261205T003000Z\r\nSUMMARY:Imersão Umbanda Natural (dia 1) - ao vivo no YouTube\r\nEND:VEVENT\r\n'+
+  'BEGIN:VEVENT\r\nUID:iun13-d2@aranduacademy.com.br\r\nDTSTAMP:20261130T000000Z\r\nDTSTART:20261205T120000Z\r\nDTEND:20261205T180000Z\r\nSUMMARY:Imersão Umbanda Natural (dia 2) - ao vivo no YouTube\r\nEND:VEVENT\r\nEND:VCALENDAR';
   var a=document.createElement('a'); a.href=URL.createObjectURL(new Blob([ics],{type:'text/calendar'})); a.download='imersao-umbanda-natural.ics'; a.click();
 });
 </script>
