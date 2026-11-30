@@ -257,7 +257,7 @@ fbq('init','221011049735408');fbq('track','PageView');</script>
       <span class="tag">Última imersão do ano | Gratuita</span>
       <h1>Imersão Umbanda Natural: 2 dias para entender o que você sente e viver a Umbanda com fundamento.</h1>
       <p class="lede">Ao vivo no YouTube, com Ricardo Di Napoli. Agora gratuita e aberta para você. Basta se cadastrar.</p>
-      <a href="https://app.neverlosesales.com.br/f/n0jpqv" data-cad class="btn btn-block">Quero participar de graça</a>
+      <a href="#formulario" data-cad class="btn btn-block">Quero participar de graça</a>
     </div>
     <div class="hero-mosaic" style="margin-bottom:56px">
       <img class="m1" src="/assets-kit/img/hero-1.jpg" alt="Ricardo Di Napoli sorrindo">
@@ -289,7 +289,7 @@ fbq('init','221011049735408');fbq('track','PageView');</script>
     <div>
       <h2>Quase sempre, o problema não é falta de dom. É falta de fundamento.</h2>
       <p class="lede">Quando alguém explica o porquê de cada coisa, com calma e com teologia, a confusão dá lugar a segurança. Sem atalho e sem misticismo vazio.</p>
-      <div class="btn-center"><a href="https://app.neverlosesales.com.br/f/n0jpqv" data-cad class="btn">Quero participar de graça</a></div>
+      <div class="btn-center"><a href="#formulario" data-cad class="btn">Quero participar de graça</a></div>
     </div>
   </div>
 </section>
@@ -301,7 +301,7 @@ fbq('init','221011049735408');fbq('track','PageView');</script>
       <p><strong>Dia 1, sexta, 04/12, das 18h30 às 21h30: Sintonia e Percepção.</strong><br>Vamos entender a lógica por trás da sensibilidade, da intuição e da chamada mediunidade, com vivências guiadas ao vivo.</p>
       <p><strong>Dia 2, sábado, 05/12, das 9h às 15h: Entidades e Fundamentos.</strong><br>Vamos conhecer os arquétipos espirituais da Umbanda e o que cada um representa, de forma teológica.</p>
       <p>Você sai com mais clareza sobre o que é sensibilidade, o que é intuição e como caminhar com fundamento.</p>
-      <div class="btn-center"><a href="https://app.neverlosesales.com.br/f/n0jpqv" data-cad class="btn">Quero participar de graça</a></div>
+      <div class="btn-center"><a href="#formulario" data-cad class="btn">Quero participar de graça</a></div>
     </div>
     <div class="block-photo"><img src="/assets-kit/img/cronograma-1.jpg" style="object-position:50% 20%" alt="Ricardo gesticulando durante a fala, ao vivo"></div>
   </div>
@@ -338,7 +338,7 @@ fbq('init','221011049735408');fbq('track','PageView');</script>
       <h3>Faça seu cadastro gratuito</h3>
       <!-- Formulário Never Lose (link público; iframe bloqueado pelo Never Lose) ID 81ee8153-42a9-422c-adea-0a6ffc4e7d1f (tag IUN13-GRATUITA). Ao concluir, ele mesmo redireciona para /obrigado-gratuita/, onde disparam Lead e CompleteRegistration. -->
       <div class="cad-embed">
-                <a href="https://app.neverlosesales.com.br/f/n0jpqv" class="btn btn-block cad-alt" id="cadLink" data-cad>Quero participar de graça</a>
+                <a href="#formulario" class="btn btn-block cad-alt" id="cadLink" data-cad>Quero participar de graça</a>
       </div>
       <p class="cad-nota">Você vai receber o link e os avisos por e-mail e WhatsApp. Seus dados ficam só com a Arandu Academy.</p>
     </div>
@@ -346,7 +346,7 @@ fbq('init','221011049735408');fbq('track','PageView');</script>
 </section>
 
 <footer>Imersão Umbanda Natural — Ricardo Di Napoli · Arandu Academy — Todos os direitos reservados</footer>
-<div class="cta-sticky" id="sticky"><a href="https://app.neverlosesales.com.br/f/n0jpqv" data-cad class="btn btn-block">Quero participar de graça</a></div>
+<div class="cta-sticky" id="sticky"><a href="#formulario" data-cad class="btn btn-block">Quero participar de graça</a></div>
 <script>
 /* Lead e CompleteRegistration NÃO disparam aqui: só em /obrigado-gratuita/ (envio deu certo). */
 var CADASTRO = { formLink: 'https://app.neverlosesales.com.br/f/n0jpqv' };
@@ -356,10 +356,43 @@ var CADASTRO = { formLink: 'https://app.neverlosesales.com.br/f/n0jpqv' };
   ['utm_source','utm_medium','utm_campaign','utm_content','utm_term'].forEach(function(k){ if(sp.get(k)) q.push(k+'='+encodeURIComponent(sp.get(k))); });
   var url=CADASTRO.formLink+(q.length?'?'+q.join('&'):'');
   /* O Never Lose bloqueia o formulário dentro de iframe (testado): todos os botões abrem o formulário com as UTMs */
-  Array.prototype.forEach.call(document.querySelectorAll('a[data-cad]'),function(a){ a.href=url; });
   var h=document.getElementById('hero'), s=document.getElementById('sticky'), c=document.getElementById('cadastro');
   function sc(){ var y=h.getBoundingClientRect().bottom<0, r=c.getBoundingClientRect(); s.classList.toggle('show', y && !(r.top<innerHeight && r.bottom>0)); }
   addEventListener('scroll',sc,{passive:true}); sc();
+})();
+</script>
+<!-- Popup com o formulário do Never Lose (n0jpqv, tag IUN13-GRATUITA). Botões: href="#formulario". -->
+<style>
+#nl-popup{border:0;padding:0;width:min(480px,calc(100% - 20px));max-width:none;border-radius:20px;overflow:hidden;background:#FAFAF7;color:#2B2B2A}
+#nl-popup::backdrop{background:rgba(20,24,14,.75)}
+html:has(#nl-popup[open]){overflow:hidden}
+#nl-popup header{padding:24px 64px 18px 24px;background:#333C24;color:#FAFAF7}
+#nl-popup h3{margin:0;font-family:Fraunces,Georgia,serif;font-size:1.75rem;line-height:1.25;color:inherit}
+#nl-popup .fechar{position:absolute;top:12px;right:12px;width:44px;height:44px;border:0;border-radius:50%;background:rgba(255,255,255,.18);color:#fff;font-size:26px;line-height:1;cursor:pointer}
+#nl-popup iframe{display:block;width:100%;height:min(560px,calc(100vh - 150px));height:min(560px,calc(100dvh - 150px));border:0;background:#FAFAF7}
+</style>
+<dialog id="nl-popup" aria-label="Cadastro gratuito">
+  <header><h3>Faça seu cadastro gratuito</h3></header>
+  <button class="fechar" type="button" aria-label="Fechar">×</button>
+  <iframe title="Formulário de inscrição"></iframe>
+</dialog>
+<script>
+(function(){
+  var FORMULARIO = 'https://app.neverlosesales.com.br/f/n0jpqv';
+  var p = document.getElementById('nl-popup'), quadro = p.querySelector('iframe');
+  function abrir(e){
+    if (e) e.preventDefault();
+    if (!quadro.src) {
+      // leva as UTMs da página para o formulário
+      var q = new URLSearchParams(location.search); q.set('embed', 'true');
+      quadro.src = FORMULARIO + '?' + q.toString();
+    }
+    if (!p.open) p.showModal();
+  }
+  document.querySelectorAll('a[href="#formulario"]').forEach(function(a){ a.addEventListener('click', abrir); });
+  p.querySelector('.fechar').addEventListener('click', function(){ p.close(); });
+  p.addEventListener('click', function(e){ if (e.target === p) p.close(); });
+  if (location.hash === '#formulario') abrir();
 })();
 </script>
 </body>
